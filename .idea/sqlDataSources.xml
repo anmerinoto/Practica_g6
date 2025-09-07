@@ -2,7 +2,7 @@
 <project version="4">
   <component name="DdlMappings">
     <mapping uuid="7eb8b610-cd64-447f-a1d0-d63187906030" name="dbpracticaG6@localhost Mapping">
-      <data-sources db="797d11e2-0974-46b3-b97b-70758a1a2876" />
+      <data-sources db="797d11e2-0974-46b3-b97b-70758a1a2876" ddl="a9a99a5e-c72b-4616-b81a-c74df2445c9b" />
       <scope>
         <node negative="1">
           <node kind="database" negative="1" />
@@ -16,5 +16,22 @@
         </node>
       </scope>
     </mapping>
+  </component>
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="a9a99a5e-c72b-4616-b81a-c74df2445c9b" />
+          <option name="name" value="dbpracticaG6@localhost (DDL)" />
+          <option name="dbmsName" value="POSTGRES" />
+          <option name="urls">
+            <array>
+              <option value="file://$PROJECT_DIR$/.venv_practica_G6" />
+            </array>
+          </option>
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+      </list>
+    </option>
   </component>
 </project>
