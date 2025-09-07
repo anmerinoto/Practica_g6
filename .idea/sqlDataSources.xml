@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="7eb8b610-cd64-447f-a1d0-d63187906030" name="dbpracticaG6@localhost Mapping">
+      <data-sources db="797d11e2-0974-46b3-b97b-70758a1a2876" />
+      <scope>
+        <node negative="1">
+          <node kind="database" negative="1" />
+          <node kind="database">
+            <name qname="@" />
+            <name qname="postgres" />
+            <name qname="template0" />
+            <name qname="template1" />
+            <node kind="schema" negative="1" />
+          </node>
+        </node>
+      </scope>
+    </mapping>
+  </component>
+</project>
